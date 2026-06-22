@@ -1,0 +1,30 @@
+{
+  "n_obs": 320,
+  "n_predictors": 14,
+  "r_squared": 0.857,
+  "adj_r_squared": 0.8504,
+  "f_pvalue": 1.2489132303719173e-119,
+  "test_r_squared": 0.8251,
+  "test_rmse": 41685.41,
+  "max_vif": 77.34,
+  "significant_drivers": [
+    "marketing_spend",
+    "footfall",
+    "staff_count",
+    "inventory_availability_pct",
+    "competitor_distance_km",
+    "holiday_flag",
+    "customer_rating",
+    "region_South",
+    "region_West",
+    "store_type_High Street",
+    "store_type_Residential"
+  ],
+  "top_std_beta": [
+    "footfall",
+    "marketing_spend",
+    "store_type_Residential",
+    "staff_count",
+    "inventory_availability_pct"
+  ]
+}

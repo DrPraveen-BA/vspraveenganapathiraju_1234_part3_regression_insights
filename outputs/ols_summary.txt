@@ -1,0 +1,40 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:          monthly_sales   R-squared:                       0.857
+Model:                            OLS   Adj. R-squared:                  0.850
+Method:                 Least Squares   F-statistic:                     130.5
+Date:                Mon, 22 Jun 2026   Prob (F-statistic):          1.25e-119
+Time:                        11:13:41   Log-Likelihood:                -3838.4
+No. Observations:                 320   AIC:                             7707.
+Df Residuals:                     305   BIC:                             7763.
+Df Model:                          14                                         
+Covariance Type:            nonrobust                                         
+==============================================================================================
+                                 coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------
+const                       8.632e+04   4.49e+04      1.922      0.056   -2072.288    1.75e+05
+marketing_spend                1.2099      0.117     10.347      0.000       0.980       1.440
+footfall                      27.3362      2.306     11.853      0.000      22.798      31.875
+avg_discount_pct           -4.124e+04   3.39e+04     -1.217      0.224   -1.08e+05    2.54e+04
+staff_count                 3508.3992   1161.807      3.020      0.003    1222.228    5794.571
+inventory_availability_pct  3062.2103    426.103      7.187      0.000    2223.737    3900.683
+competitor_distance_km     -3438.1079    540.280     -6.364      0.000   -4501.256   -2374.960
+holiday_flag                1.516e+04   6127.809      2.474      0.014    3099.154    2.72e+04
+customer_rating             1.251e+04   4448.886      2.812      0.005    3755.067    2.13e+04
+region_North                9948.7136   6567.274      1.515      0.131   -2974.187    2.29e+04
+region_South                2.109e+04   6630.087      3.181      0.002    8043.064    3.41e+04
+region_West                 2.529e+04   5898.798      4.288      0.000    1.37e+04    3.69e+04
+store_type_High Street     -2.448e+04   8614.850     -2.841      0.005   -4.14e+04   -7523.772
+store_type_Mall            -1.186e+04   8968.013     -1.323      0.187   -2.95e+04    5784.766
+store_type_Residential      -4.47e+04   8748.792     -5.109      0.000   -6.19e+04   -2.75e+04
+==============================================================================
+Omnibus:                        2.968   Durbin-Watson:                   2.084
+Prob(Omnibus):                  0.227   Jarque-Bera (JB):                2.720
+Skew:                          -0.166   Prob(JB):                        0.257
+Kurtosis:                       3.307   Cond. No.                     1.22e+06
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+[2] The condition number is large, 1.22e+06. This might indicate that there are
+strong multicollinearity or other numerical problems.

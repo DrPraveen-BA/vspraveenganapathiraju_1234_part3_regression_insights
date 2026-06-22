@@ -1,0 +1,15 @@
+,std_beta,p_value,significant
+footfall,0.6574,0.0,YES
+marketing_spend,0.2324,0.0,YES
+store_type_Residential,-0.2,0.0,YES
+staff_count,0.1668,0.0027,YES
+inventory_availability_pct,0.1581,0.0,YES
+competitor_distance_km,-0.1408,0.0,YES
+store_type_High Street,-0.1136,0.0048,YES
+region_West,0.1105,0.0,YES
+region_South,0.0794,0.0016,YES
+customer_rating,0.0626,0.0052,YES
+holiday_flag,0.0552,0.0139,YES
+store_type_Mall,-0.0487,0.1869,no
+region_North,0.0384,0.1308,no
+avg_discount_pct,-0.0271,0.2244,no
