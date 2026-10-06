@@ -1,4 +1,28 @@
-﻿# Part 3 - Regression Insights (What Drives Monthly Store Sales)
+<div align="center">
+
+# 📈 What Drives Monthly Store Sales
+
+**Multiple linear regression on 320 store-months to find the levers that really move sales.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+<sub>Capstone project for the **BITSoM Business Analytics with Gen & Agentic AI** program.</sub>
+
+</div>
+
+![Preview](screenshots/02_driver_importance.png)
+
+## ⚡ Key results
+
+- Model explains **~86% of sales variation** (R² 0.857) and generalises (test R² 0.825)
+- **Footfall and marketing spend** are the strongest levers
+- **Discounting does not drive sales** (p = 0.22) — a candidate for budget reallocation
+- Inventory availability, customer rating and staffing all significantly lift sales
+
+<details>
+<summary><b>📘 Full project write-up</b> (problem, data, method, assumptions, limitations)</summary>
+
+# Part 3 - Regression Insights (What Drives Monthly Store Sales)
 
 **Student:** V S Praveen Ganapathiraju  
 **Student ID:** 1234  
@@ -103,3 +127,13 @@ All in `screenshots/`:
 pip install -r requirements.txt
 jupyter notebook notebooks/part3_regression_insights.ipynb
 ```
+
+</details>
+
+---
+
+<div align="center">
+
+By <a href="https://github.com/DrPraveen-BA">Dr Praveen GVS</a> · Part of my <a href="https://github.com/DrPraveen-BA?tab=repositories&q=vspraveenganapathiraju">business analytics capstone series</a> · ⭐ if you found it useful
+
+</div>
